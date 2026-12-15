@@ -1,5 +1,9 @@
 # log
 
+## 2026-12-15
+
+体調があまりすぐれない. nah,
+
 ## 2026-12-14
 
 applied statistical analysisのグループワーク.
